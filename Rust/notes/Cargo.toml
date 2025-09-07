@@ -1,0 +1,13 @@
+[package]
+name = "notes"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+chrono = "0.4.41"
+crossterm = "0.29.0"
+ratatui = "0.29.0"
+serde = "1.0.219"
+
+[environment-variables]
+RUST_BACKTRACE=1

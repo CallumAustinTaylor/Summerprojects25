@@ -1,0 +1,10 @@
+[package]
+name = "json_to_stdout"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+serde = { version = "1.0.219", features = ["derive"]}
+serde_json = "1.0.143"
+serenity = "0.12.4"
+tokio = { version = "1.47.1", features = ["rt-multi-thread"]}

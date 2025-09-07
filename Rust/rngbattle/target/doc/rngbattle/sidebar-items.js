@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["CoinToss","GameState"],"fn":["attack","coin_flip","coin_toss","game_status","main","player_priority"],"struct":["Responses"]};

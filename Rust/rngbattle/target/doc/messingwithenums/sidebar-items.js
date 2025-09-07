@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["LifeState"],"fn":["enemy_skill","main"]};

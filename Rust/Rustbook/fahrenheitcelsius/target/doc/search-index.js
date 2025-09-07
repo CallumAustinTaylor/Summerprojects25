@@ -1,0 +1,4 @@
+var searchIndex = new Map(JSON.parse('[["fahrenheitcelsius",{"t":"H","n":["main"],"q":[[0,"fahrenheitcelsius"]],"i":"`","f":"{{}b}","D":"`","p":[[1,"unit"]],"r":[],"b":[],"c":"OjAAAAAAAAA=","e":"OjAAAAEAAAAAAAEAEAAAAAAAAQA=","P":[]}],["fahrenheitcelsius",{"t":"HH","n":["main","str_to_f32"],"q":[[0,"fahrenheitcelsius"]],"i":"``","f":"{{}b}{{{f{d}}}h}","D":"`","p":[[1,"unit"],[1,"str"],[1,"reference",null,null,1],[1,"f32"]],"r":[],"b":[],"c":"OjAAAAAAAAA=","e":"OjAAAAEAAAAAAAIAEAAAAAAAAQACAA==","P":[]}]]'));
+if (typeof exports !== 'undefined') exports.searchIndex = searchIndex;
+else if (window.initSearch) window.initSearch(searchIndex);
+//{"start":39,"fragment_lengths":[194,273]}
